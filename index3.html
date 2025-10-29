@@ -1,0 +1,93 @@
+<!doctype html>
+<html class="h-fit">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gradient-to-br from-blue-800 to-[#0f172a] bg-no-repeat bg-cover bg-center m-5">
+    <div class="mx-auto h-full w-[90%] relative py-8">
+      <div class=" absolute flex justify-between w-full h-10 bg-gray-500 rounded-lg px-2 py-1">
+        <img src="logo.svg" alt="" class="w-40">
+        <img src="icon-sun.svg" alt="" class="w-10">
+      </div>
+      <div class="flex absolute w-full justify-between mt-15">
+        <h2 class="text-white font-bold text-2xl mt-">Extensions List</h2>
+        <div>
+            <button class="px-4 py-2 bg-orange-300 rounded-2xl cursor-pointer"> <a href="index.html">All</a></button>
+            <button class="text-white py-2 px-4 bg-gray-500 rounded-2xl cursor-pointer"> <a href="index2.html">Active</a></button>
+            <button class="text-white py-2 px-4 rounded-2xl bg-gray-300 cursor-pointer"> <a href="index3.html">Inactive</a></button>
+        </div>
+      </div>
+
+      <div class="mt-30 grid grid-cols-3 gap-3">
+    
+        <div class="w-full p-3 bg-gray-800 rounded-lg">
+            <div class="flex gap-4 items-start py-2">
+                <img src="logo-speed-boost.svg" alt="Json wizzard" class="w-10">
+                <div>
+                    <h3 class="text-white font-bold">SpeedBoost</h3>
+                    <p class="text-white">Optimizes browser resource usage to  <br> acceleratepage loading.</p>
+                </div>
+            </div>
+            <div class="flex justify-between items-center mt-3">
+                <button class="py-2 px-4 rounded-3xl border border-white hover:bg-pink-200 text-white hover:text-black cursor-pointer">Remove</button>
+                <div class="w-8 h-4 rounded-2xl bg-red-300 relative">
+                    <span class="absolute w-4 bg-white h-4 rounded-[50%]"></span>
+                </div>
+            </div>
+        </div>
+    
+        <div class="w-full p-3 bg-gray-800 rounded-lg">
+            <div class="flex gap-4 items-start py-2">
+                <img src="logo-viewport-buddy.svg" alt="Markup notes" class="w-10">
+                <div>
+                    <h3 class="text-white font-bold">ViewportBuddy</h3>
+                    <p class="text-white">Stimulates variuos screen resolutions <br> directly within the browser</p>
+                </div>
+            </div>
+            <div class="flex justify-between items-center mt-3">
+                <button class="py-2 px-4 rounded-3xl border border-white hover:bg-pink-200 text-white hover:text-black cursor-pointer">Remove</button>
+                <div class="w-8 h-4 rounded-2xl bg-red-300 relative">
+                    <span class="absolute w-4 bg-white h-4 rounded-[50%]"></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolue w-full p-3 bg-gray-800 rounded-lg border-white flex flex-col gap-3">
+            <div class="flex gap-4 items-start py-2">
+                <img src="logo-grid-guides.svg" alt="Palette picker" class="w-10">
+                <div>
+                    <h3 class="text-white font-bold">GridGuides</h3>
+                    <p class="text-white">Overlay customizable grids and <br>alignment guides on any webpage.</p>
+                </div>
+            </div>
+            <div class="flex justify-between items-center mt-3">
+                <button class="py-2 px-4 rounded-3xl border border-white hover:bg-pink-200 text-white hover:text-black cursor-pointer">Remove</button>
+                <div class="w-8 h-4 rounded-2xl bg-red-300 relative">
+                    <span class="absolute w-4 bg-white h-4 rounded-[50%]"></span>
+                </div>
+            </div>
+        </div>
+      
+        <div class="absolue w-full p-3 bg-gray-800 rounded-lg border-white flex flex-col gap-3">
+            <div class="flex gap-4 items-start py-2">
+                <img src="logo-dom-snapshot.svg" alt="Consol plus" class="w-10">
+                <div>
+                    <h3 class="text-white font-bold">DOM Snapshot</h3>
+                    <p class="text-white">Capture and export DOM structures<br> quickly</p>
+                </div>
+            </div>
+            <div class="flex justify-between items-center mt-3">
+                <button class="py-2 px-4 rounded-3xl border border-white hover:bg-pink-200 text-white hover:text-black cursor-pointer">Remove</button>
+                <div class="w-8 h-4 rounded-2xl bg-red-300 relative">
+                    <span class="absolute w-4 bg-white h-4 rounded-[50%]"></span>
+                </div>
+            </div>
+        </div>
+   
+    </div>
+
+    <script src="scripts/script.js"></script>
+  </body>
+</html>

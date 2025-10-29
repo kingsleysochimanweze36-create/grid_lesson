@@ -1,0 +1,23 @@
+/* Add this in your CSS or as a Tailwind custom class */
+.toggle-moved {
+  position: absolute;
+  transform: translateX(100%); /* Moves span to the right */
+}
+
+#card.light-mode{
+    background-color: white !important;
+    color: black !important;
+}
+
+.translate-left {
+  transform: translateX(-100%);
+}
+.translate-right {
+  transform: translateX(100%);
+}
+.translate-up {
+  transform: translateY(-100%);
+}
+.translate-down {
+  transform: translateY(100%);
+}

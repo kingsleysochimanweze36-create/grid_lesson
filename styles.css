@@ -1,0 +1,22 @@
+/* body{
+    background: linear-gradient();
+    
+}
+.tab-cards{
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+      flex-direction: row;
+
+}
+.card{
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    background:#1c2333 ;
+    width: 2rem;
+    height: 0.5rem;
+    display: flex;
+    flex-direction: row;
+} */
